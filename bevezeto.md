@@ -19,8 +19,8 @@ Ebből lett ez a gyűjtemény. Minden appnak megvan a saját története: melyik
 - [**ShelfLife**]({{ '/shelflife/' | relative_url }}) – a kamra és a hűtő rendje, egy emberre
 - [**Plainly**]({{ '/plainly/' | relative_url }}) – egyszemélyes pénzügyek, napi könyvelés nélkül
 - [**Alpha**]({{ '/alpha/' | relative_url }}) – a kutya nálam maradt, és mindig én viszem sétálni
-- **Noiseloom** – amikor nehezen jött a nyugalom és az alvás
-- **Sourdough** – nosza, süssünk kenyeret
+- [**Noiseloom**](https://play.google.com/store/apps/details?id=hu.rsc.noise&referrer={{ site.play_referrer }}) (Google Play) – amikor nehezen jött a nyugalom és az alvás
+- [**Sourdough**](https://play.google.com/store/apps/details?id=hu.rsc.sourdough&referrer={{ site.play_referrer }}) (Google Play) – nosza, süssünk kenyeret
 - [**Solfino**]({{ '/solfino/' | relative_url }}) – a sok szabad időben elkezdtem gitározni
 - [**Then & Now Camera**]({{ '/then-and-now/' | relative_url }}) – egy régi álom: ugyanonnan, ugyanabból a szögből megmutatni, mennyit változott valami
 - [**SliceDash**]({{ '/slicedash/' | relative_url }}) – retró játék, hogy a gyerek is lássa, min nőttünk fel

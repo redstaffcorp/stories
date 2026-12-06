@@ -18,6 +18,7 @@ Utána egyedül kellett újraépítenem a hétköznapjaimat, és ahol elakadtam,
   <li>
     {% if s.ready %}<a href="{{ s.url | relative_url }}">{{ s.title }}</a>{% else %}{{ s.title }} <span class="small">(hamarosan)</span>{% endif %}
     <span class="cat">{{ s.summary }}</span>
+    {% if s.package %}<span class="cat"><a href="https://play.google.com/store/apps/details?id={{ s.package }}&amp;referrer={{ site.play_referrer }}">Google Play</a></span>{% endif %}
   </li>
 {% endfor %}
 </ol>
