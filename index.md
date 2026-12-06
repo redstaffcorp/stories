@@ -4,7 +4,9 @@ title: "Újraépíteni a hétköznapokat"
 
 # Újraépíteni a hétköznapokat
 
-Programozó vagyok, és elváltam. Utána egyedül kellett újraépítenem a hétköznapjaimat, és ahol elakadtam, írtam magamnak egy appot. Később előkerültek a régi álmok is, és volt, amit a gyerekemmel találtunk ki együtt. Itt ezeknek az appoknak a története olvasható.
+Sok mindent szerettem volna elérni 50 éves korom előtt: leszokni a cigiről, megtanulni gitározni, lefutni az első maratonomat és milliomossá válni. Mondjuk ezeket már 30 és 40 éves koromra is szerettem volna elérni, de még mindig nem késő. A cigiről amúgy sikerült leszoknom. Viszont volt valami, amit nem terveztem 50 éves korom előtt: elvált programozónak lenni. A terveim ellenére ez sikerült.
+
+Utána egyedül kellett újraépítenem a hétköznapjaimat, és ahol elakadtam, írtam magamnak egy appot. Később előkerültek a régi álmok is, és volt, amit a gyerekemmel találtunk ki együtt. Itt ezeknek az appoknak a története olvasható.
 
 [Miért születtek ezek az appok →]({{ '/bevezeto/' | relative_url }})
 
