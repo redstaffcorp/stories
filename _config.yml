@@ -8,6 +8,9 @@ baseurl: "/stories"
 # A Play-linkekre tett mérőparaméter (Play Console > Felhasználószerzés)
 play_referrer: "utm_source%3Dstories%26utm_medium%3Dweb"
 
+plugins:
+  - jekyll-sitemap
+
 markdown: kramdown
 permalink: pretty
 
