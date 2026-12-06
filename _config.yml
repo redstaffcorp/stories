@@ -1,0 +1,26 @@
+title: "Újraépíteni a hétköznapokat"
+description: "Egy elvált programozó appjai és a történeteik: mi volt a gond, és hogyan lett belőle alkalmazás."
+lang: hu
+author: "Red Staff Corp."
+url: "https://redstaffcorp.github.io"
+baseurl: "/stories"
+
+# A Play-linkekre tett mérőparaméter (Play Console > Felhasználószerzés)
+play_referrer: "utm_source%3Dstories%26utm_medium%3Dweb"
+
+markdown: kramdown
+permalink: pretty
+
+collections:
+  stories:
+    output: true
+    permalink: /:name/
+
+defaults:
+  - scope: { path: "", type: stories }
+    values: { layout: story }
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude:
+  - README.md

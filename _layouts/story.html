@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% assign all = site.stories | sort: "order" %}
+<article class="story">
+  <p class="kicker">A sorozat {{ page.order }}. része</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.ready %}
+    {{ content }}
+  {% else %}
+    <p class="soon">Ez a történet hamarosan érkezik.</p>
+  {% endif %}
+
+  {% if page.package %}
+  <p class="play">
+    <a class="button" href="https://play.google.com/store/apps/details?id={{ page.package }}&amp;referrer={{ site.play_referrer }}">{{ page.app }} a Google Playen</a>
+    <span class="small">Ingyenes, reklámmal.</span>
+  </p>
+  {% endif %}
+</article>
+
+<nav class="pager">
+  {% for s in all %}
+    {% if s.url == page.url %}
+      {% assign i = forloop.index0 %}
+      {% assign prev_i = i | minus: 1 %}
+      {% assign next_i = i | plus: 1 %}
+      {% if prev_i >= 0 %}{% assign p = all[prev_i] %}<a class="prev" href="{{ p.url | relative_url }}">← {{ p.title }}</a>{% endif %}
+      {% if all[next_i] and all[next_i].ready %}{% assign n = all[next_i] %}<a class="next" href="{{ n.url | relative_url }}">{{ n.title }} →</a>{% endif %}
+    {% endif %}
+  {% endfor %}
+</nav>
