@@ -1,19 +1,21 @@
 ---
 layout: default
 ---
-{% assign all = site.stories | sort: "order" %}
+{% assign lang = page.lang | default: site.lang %}
+{% assign t = site.data.i18n[lang] %}
+{% if lang == "en" %}{% assign all = site.stories_en | sort: "order" %}{% else %}{% assign all = site.stories | sort: "order" %}{% endif %}
 <article class="story">
-  <p class="kicker">A sorozat {{ page.order }}. része</p>
+  <p class="kicker">{{ t.part_pre }}{{ page.order }}{{ t.part_post }}</p>
   <h1>{{ page.title }}</h1>
   {% if page.ready %}
     {{ content }}
   {% else %}
-    <p class="soon">Ez a történet hamarosan érkezik.</p>
+    <p class="soon">{{ t.story_soon }}</p>
   {% endif %}
 
   {% if page.package %}
   <p class="play">
-    <a class="button" href="https://play.google.com/store/apps/details?id={{ page.package }}&amp;referrer={{ site.play_referrer }}">{{ page.app }} a Google Playen</a>
+    <a class="button" href="https://play.google.com/store/apps/details?id={{ page.package }}&amp;referrer={{ t.play_referrer }}">{{ page.app }} {{ t.on_play }}</a>
   </p>
   {% endif %}
 </article>

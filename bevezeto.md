@@ -1,5 +1,6 @@
 ---
 title: "Miért születtek ezek az appok"
+alt: "/en/intro/"
 description: "Egy elvált programozó arról, hogyan lettek a hétköznapi elakadásaiból és a régi álmaiból appok."
 ---
 

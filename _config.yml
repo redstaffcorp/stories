@@ -18,10 +18,17 @@ collections:
   stories:
     output: true
     permalink: /:name/
+  stories_en:
+    output: true
+    permalink: /en/:name/
 
 defaults:
   - scope: { path: "", type: stories }
     values: { layout: story }
+  - scope: { path: "", type: stories_en }
+    values: { layout: story, lang: en }
+  - scope: { path: "en" }
+    values: { lang: en }
   - scope: { path: "" }
     values: { layout: default }
 

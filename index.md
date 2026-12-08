@@ -12,20 +12,4 @@ Utána egyedül kellett újraépítenem a hétköznapjaimat, és ahol elakadtam,
 
 ## A történetek
 
-{% assign all = site.stories | sort: "order" %}
-<ol class="stories">
-{% for s in all %}
-  <li>
-    {% if s.ready %}<a href="{{ s.url | relative_url }}">{{ s.title }}</a>{% else %}{{ s.title }} <span class="small">(hamarosan)</span>{% endif %}
-    <span class="cat">{{ s.summary }}</span>
-    {% if s.package %}<span class="cat"><a href="https://play.google.com/store/apps/details?id={{ s.package }}&amp;referrer={{ site.play_referrer }}">Google Play</a></span>{% endif %}
-  </li>
-{% endfor %}
-{% for s in site.data.hamarosan %}
-  <li>
-    {{ s.app }} <span class="small">(hamarosan)</span>
-    <span class="cat">{{ s.summary }}</span>
-    {% if s.package %}<span class="cat"><a href="https://play.google.com/store/apps/details?id={{ s.package }}&amp;referrer={{ site.play_referrer }}">Google Play</a></span>{% endif %}
-  </li>
-{% endfor %}
-</ol>
+{% include story-list.html lang="hu" %}

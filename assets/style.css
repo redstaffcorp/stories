@@ -12,6 +12,8 @@ body {
 }
 header.site, main, footer.site { max-width: 38rem; margin: 0 auto; padding: 0 1.25rem; }
 header.site { padding-top: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+header.site { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+header.site .lang { font-family: system-ui, sans-serif; font-size: .9rem; }
 header.site .home { font-family: system-ui, sans-serif; font-weight: 600; color: var(--text); text-decoration: none; }
 main { padding-top: 2rem; padding-bottom: 2rem; }
 h1, h2 { font-family: system-ui, sans-serif; line-height: 1.25; }

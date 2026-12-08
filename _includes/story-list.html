@@ -1,0 +1,18 @@
+{% assign t = site.data.i18n[include.lang] %}
+{% if include.lang == "en" %}{% assign all = site.stories_en | sort: "order" %}{% else %}{% assign all = site.stories | sort: "order" %}{% endif %}
+<ol class="stories">
+{% for s in all %}
+  <li>
+    {% if s.ready %}<a href="{{ s.url | relative_url }}">{{ s.title }}</a>{% else %}{{ s.title }} <span class="small">({{ t.soon }})</span>{% endif %}
+    <span class="cat">{{ s.summary }}</span>
+    {% if s.package %}<span class="cat"><a href="https://play.google.com/store/apps/details?id={{ s.package }}&amp;referrer={{ t.play_referrer }}">Google Play</a></span>{% endif %}
+  </li>
+{% endfor %}
+{% for s in site.data.hamarosan %}
+  <li>
+    {{ s.app }} <span class="small">({{ t.soon }})</span>
+    <span class="cat">{% if include.lang == "en" %}{{ s.summary_en }}{% else %}{{ s.summary }}{% endif %}</span>
+    {% if s.package %}<span class="cat"><a href="https://play.google.com/store/apps/details?id={{ s.package }}&amp;referrer={{ t.play_referrer }}">Google Play</a></span>{% endif %}
+  </li>
+{% endfor %}
+</ol>
