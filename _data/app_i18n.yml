@@ -1,0 +1,36 @@
+# Az appoldalak (_layouts/app.html) felület-szövegei nyelvenként. Új nyelvnél ide is fel kell venni.
+en:
+  name: "English"
+  get_on_play: "Get it on Google Play"
+  price_note: "Free, with ads · Android"
+  faq: "Questions and answers"
+  story: "The story behind the app"
+  privacy: "Privacy policy"
+hu:
+  name: "Magyar"
+  get_on_play: "Letöltés a Google Playről"
+  price_note: "Ingyenes, reklámokkal · Android"
+  faq: "Kérdések és válaszok"
+  story: "Az app története"
+  privacy: "Adatvédelmi nyilatkozat"
+pt:
+  name: "Português"
+  get_on_play: "Baixar no Google Play"
+  price_note: "Grátis, com anúncios · Android"
+  faq: "Perguntas e respostas"
+  story: "A história do app"
+  privacy: "Política de privacidade"
+es:
+  name: "Español"
+  get_on_play: "Descargar en Google Play"
+  price_note: "Gratis, con anuncios · Android"
+  faq: "Preguntas y respuestas"
+  story: "La historia de la app"
+  privacy: "Política de privacidad"
+tr:
+  name: "Türkçe"
+  get_on_play: "Google Play'den indir"
+  price_note: "Ücretsiz, reklamlı · Android"
+  faq: "Sorular ve cevaplar"
+  story: "Uygulamanın hikâyesi"
+  privacy: "Gizlilik politikası"

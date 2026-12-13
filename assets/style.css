@@ -34,3 +34,15 @@ ol.stories { padding-left: 1.25rem; }
 ol.stories li { margin: .6rem 0; }
 ol.stories .cat { display: block; font-family: system-ui, sans-serif; font-size: .85rem; color: var(--muted); }
 footer.site { border-top: 1px solid var(--line); padding-top: 1rem; padding-bottom: 2rem; font-family: system-ui, sans-serif; font-size: .95rem; }
+
+/* Appoldalak (_layouts/app.html) */
+.app-page header.site .home { display: flex; align-items: center; gap: .5rem; }
+.app-icon { border-radius: .45rem; }
+.app-page header.site .langs { font-family: system-ui, sans-serif; font-size: .85rem; color: var(--muted); }
+.app .lead { font-size: 1.15rem; }
+.app .play { margin: 1.5rem 0; }
+.app h2 { margin-top: 2.25rem; font-size: 1.3rem; }
+.shots { display: flex; gap: .75rem; overflow-x: auto; padding: .25rem 0 .75rem; scroll-snap-type: x mandatory; }
+.shots img { flex: 0 0 auto; width: 11rem; height: auto; border-radius: .6rem; border: 1px solid var(--line); scroll-snap-align: start; }
+.faq dt { font-family: system-ui, sans-serif; font-weight: 600; margin-top: 1rem; }
+.faq dd { margin: .25rem 0 0; }

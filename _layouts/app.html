@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+{% comment %}
+  Appoldal-sablon. Egy app = egy mappa: apps/<app_id>/ (angol, alapnyelv), apps/<app_id>/<lang>/ (további nyelvek), apps/<app_id>/img/.
+  A nyelvi változatokat az azonos app_id köti össze (nyelvváltó, hreflang). Felület-szövegek: _data/app_i18n.yml.
+{% endcomment %}
+{% assign lang = page.lang | default: "en" %}
+{% assign t = site.data.app_i18n[lang] | default: site.data.app_i18n.en %}
+{% assign siblings = site.pages | where: "app_id", page.app_id | sort: "lang" %}
+{% assign default_page = siblings | where: "lang", "en" | first | default: page %}
+{% assign base = default_page.url %}
+{% capture play %}https://play.google.com/store/apps/details?id={{ page.package }}&referrer=utm_source%3Dapppage%26utm_medium%3Dweb%26utm_content%3D{{ lang }}{% endcapture %}
+{% assign full_title = page.title | append: " – " | append: page.app %}
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {% if page.screenshots %}<meta property="og:image" content="{{ base | append: page.screenshots[0].src | absolute_url }}">{% endif %}
+  <meta name="google-site-verification" content="aBkHAOs0HTPsgRdehIcdINioW_S7fnsaP4JSGGr6KCw">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% for s in siblings %}<link rel="alternate" hreflang="{{ s.lang }}" href="{{ s.url | absolute_url }}">
+  {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ default_page.url | absolute_url }}">
+  {% if page.icon %}<link rel="icon" href="{{ base | append: page.icon | relative_url }}">{% endif %}
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": {{ page.app | jsonify }},
+    "operatingSystem": "Android",
+    "applicationCategory": {{ page.category | default: "UtilitiesApplication" | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "inLanguage": {{ lang | jsonify }},
+    "url": {{ page.url | absolute_url | jsonify }},
+    "downloadUrl": {{ play | jsonify }},
+    "installUrl": {{ play | jsonify }},
+    {% if page.icon %}"image": {{ base | append: page.icon | absolute_url | jsonify }},{% endif %}
+    {% if page.screenshots %}"screenshot": [{% for s in page.screenshots %}{{ base | append: s.src | absolute_url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],{% endif %}
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "publisher": { "@type": "Organization", "name": {{ site.author | jsonify }} }
+  }
+  </script>
+  {% if page.faq %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{% for f in page.faq %}
+      { "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}
+    ]
+  }
+  </script>
+  {% endif %}
+</head>
+<body class="app-page">
+  <header class="site">
+    <span class="home">{% if page.icon %}<img class="app-icon" src="{{ base | append: page.icon | relative_url }}" alt="" width="32" height="32">{% endif %}{{ page.app }}</span>
+    {% if siblings.size > 1 %}
+    <nav class="langs">
+      {% for s in siblings %}{% assign n = site.data.app_i18n[s.lang].name | default: s.lang %}{% if s.url == page.url %}<span>{{ n }}</span>{% else %}<a href="{{ s.url | relative_url }}" hreflang="{{ s.lang }}" lang="{{ s.lang }}">{{ n }}</a>{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %}
+    </nav>
+    {% endif %}
+  </header>
+  <main>
+    <article class="app">
+      <h1>{{ page.headline | default: page.title }}</h1>
+      {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+      <p class="play"><a class="button" href="{{ play }}">{{ t.get_on_play }}</a> <span class="small">{{ page.price_note | default: t.price_note }}</span></p>
+
+      {% if page.screenshots %}
+      <div class="shots">
+        {% for s in page.screenshots %}<img src="{{ base | append: s.src | relative_url }}" alt="{{ s.alt | escape }}" width="270" height="480" loading="lazy">{% endfor %}
+      </div>
+      {% endif %}
+
+      {{ content }}
+
+      {% if page.faq %}
+      <h2>{{ t.faq }}</h2>
+      <dl class="faq">
+        {% for f in page.faq %}<dt>{{ f.q }}</dt><dd>{{ f.a }}</dd>
+        {% endfor %}
+      </dl>
+      {% endif %}
+
+      <p class="play"><a class="button" href="{{ play }}">{{ t.get_on_play }}</a></p>
+    </article>
+  </main>
+  <footer class="site">
+    <p>{% if page.story %}<a href="{{ page.story | relative_url }}">{{ t.story }}</a>{% endif %}{% if page.story and page.privacy %} · {% endif %}{% if page.privacy %}<a href="{{ page.privacy }}">{{ t.privacy }}</a>{% endif %}</p>
+    <p class="small">© {{ site.time | date: "%Y" }} {{ site.author }}</p>
+  </footer>
+</body>
+</html>

@@ -13,3 +13,13 @@ Történet-oldal az appokról: https://redstaffcorp.github.io/stories/
 - Felület-szövegek: `_data/i18n.yml`; a „hamarosan” lista angol mondata: `summary_en` a `_data/hamarosan.yml`-ben.
 - Az angol oldalak Play-linkjei `utm_source=stories_en`, így a Play Console-ban külön látszanak.
 - Ha egy magyar történet változik, az angolt is át kell vezetni.
+
+## Appoldalak (`/apps/<app>/`)
+Termékoldal appokként, az AI-asszisztenseknek és a webes keresésnek: mit tud az app, kinek való, Play-link. Nem a történet-sorozat része, saját fejléccel és címmel.
+- Egy app = egy mappa: `apps/<app>/index.md` (angol, alapnyelv) → `/stories/apps/<app>/`.
+- További nyelvek: `apps/<app>/<lang>/index.md` (pl. `pt`, `es`, `tr`, `hu`), ugyanazzal az `app_id`-vel és saját `lang`-gal. Ebből lesz a nyelvváltó és a hreflang.
+- Képek: `apps/<app>/img/` (ikon 192 px, képernyőképek 540×960 JPG). A képutak az angol oldalhoz képest relatívak, a nyelvi változatok is onnan veszik.
+- Sablon: `_layouts/app.html` (MobileApplication és FAQPage strukturált adat is), felület-szövegek: `_data/app_i18n.yml`.
+- Front matter: `app_id`, `lang`, `app`, `package`, `category`, `title`, `headline`, `description`, `lead`, `icon`, `story`, `privacy`, `screenshots`, `faq`.
+- A Play-link `utm_source=apppage`, `utm_content=<nyelv>`, így a Play Console-ban külön látszik a történetektől.
+- Amíg egy oldal nincs jóváhagyva: `published: false` (nem fordul le, a sitemapbe sem kerül).
