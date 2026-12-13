@@ -23,3 +23,4 @@ Termékoldal appokként, az AI-asszisztenseknek és a webes keresésnek: mit tud
 - Front matter: `app_id`, `lang`, `app`, `package`, `category`, `title`, `headline`, `description`, `lead`, `icon`, `story`, `privacy`, `screenshots`, `faq`.
 - A Play-link `utm_source=apppage`, `utm_content=<nyelv>`, így a Play Console-ban külön látszik a történetektől.
 - Amíg egy oldal nincs jóváhagyva: `published: false` (nem fordul le, a sitemapbe sem kerül).
+- Történet → appoldal: a történet front matterében `app_page: "/apps/<app>/hu/"` (magyar) vagy `"/apps/<app>/"` (angol); a Play-gomb mellett jelenik meg. Appoldal → történet: az appoldal `story:` mezője (lábléc) és a szöveg utolsó mondata.

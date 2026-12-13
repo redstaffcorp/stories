@@ -3,6 +3,7 @@ title: "Solfino"
 app: "Solfino"
 order: 4
 package: "hu.rsc.eartrainer"
+app_page: "/apps/solfino/"
 summary: "With all that free time, I started playing the guitar"
 description: "I've always admired people who can play an instrument. I never could. Actually, I never tried. Then one day I was at a garage sale with my kid…"
 ready: true

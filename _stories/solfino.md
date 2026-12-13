@@ -3,6 +3,7 @@ title: "Solfino"
 app: "Solfino"
 order: 4
 package: "hu.rsc.eartrainer"
+app_page: "/apps/solfino/hu/"
 summary: "A sok szabad időben elkezdtem gitározni"
 description: "Mindig csodáltam azokat, akik tudnak valamilyen hangszeren játszani. Én sosem tudtam. Igazából sosem próbáltam. Aztán egyszer egy garázsvásáron jártam a…"
 ready: true

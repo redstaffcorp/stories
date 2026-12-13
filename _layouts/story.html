@@ -16,6 +16,7 @@ layout: default
   {% if page.package %}
   <p class="play">
     <a class="button" href="https://play.google.com/store/apps/details?id={{ page.package }}&amp;referrer={{ t.play_referrer }}">{{ page.app }} {{ t.on_play }}</a>
+    {% if page.app_page %}<a href="{{ page.app_page | relative_url }}">{{ t.app_page }}</a>{% endif %}
   </p>
   {% endif %}
 </article>
