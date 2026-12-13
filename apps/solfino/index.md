@@ -1,6 +1,4 @@
 ---
-# VÁZLAT – amíg a felhasználó jóvá nem hagyja, nem kerül ki (published: false).
-published: false
 layout: app
 app_id: solfino
 lang: en
@@ -13,7 +11,7 @@ description: "Solfino is a free Android app that teaches you to recognize notes 
 lead: "Learn to recognize notes and intervals by ear, step by step. No music theory needed: every exercise explains what to do. For guitar, piano, voice or any instrument."
 icon: "img/icon.png"
 story: "/en/solfino/"
-privacy: ""
+privacy: "https://redstaffcorp.github.io/playads/policy.html"
 screenshots:
   - src: "img/screenshot-1-en.jpg"
     alt: "Note recognition: the app played E, the answer is correct, and it shows where the note is on the guitar"
