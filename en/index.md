@@ -1,8 +1,8 @@
 ---
-title: "Rebuilding everyday life"
+title: "For personal use"
 ---
 
-# Rebuilding everyday life
+# For personal use
 
 There were a lot of things I wanted to achieve before turning 50: quit smoking, learn the guitar, run my first marathon and become a millionaire. Admittedly, I had wanted all of these by 30, and then by 40, but it's still not too late. I did manage to quit smoking, by the way. There was one thing, though, that I hadn't planned for before 50: being a divorced programmer. Despite my plans, I pulled that one off.
 

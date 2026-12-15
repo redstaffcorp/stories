@@ -1,6 +1,6 @@
 # Felület-szövegek nyelvenként. A sablonok a page.lang (alapból site.lang) alapján választanak.
 hu:
-  site_title: "Újraépíteni a hétköznapokat"
+  site_title: "Saját használatra"
   site_description: "Egy elvált programozó appjai és a történeteik: mi volt a gond, és hogyan lett belőle alkalmazás."
   og_locale: "hu_HU"
   home: "/"
@@ -16,7 +16,7 @@ hu:
   switch_label: "English"
   play_referrer: "utm_source%3Dstories%26utm_medium%3Dweb"
 en:
-  site_title: "Rebuilding everyday life"
+  site_title: "For personal use"
   site_description: "A divorced programmer's apps and their stories: what the problem was, and how it became an app."
   og_locale: "en_US"
   home: "/en/"

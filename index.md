@@ -1,8 +1,8 @@
 ---
-title: "Újraépíteni a hétköznapokat"
+title: "Saját használatra"
 ---
 
-# Újraépíteni a hétköznapokat
+# Saját használatra
 
 Sok mindent szerettem volna elérni 50 éves korom előtt: leszokni a cigiről, megtanulni gitározni, lefutni az első maratonomat és milliomossá válni. Mondjuk ezeket már 30 és 40 éves koromra is szerettem volna elérni, de még mindig nem késő. A cigiről amúgy sikerült leszoknom. Viszont volt valami, amit nem terveztem 50 éves korom előtt: elvált programozónak lenni. A terveim ellenére ez sikerült.
 

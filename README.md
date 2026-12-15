@@ -1,4 +1,4 @@
-# Újraépíteni a hétköznapokat
+# Saját használatra
 
 Történet-oldal az appokról: https://redstaffcorp.github.io/stories/
 
