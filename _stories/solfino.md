@@ -1,7 +1,7 @@
 ---
 title: "Solfino"
 app: "Solfino"
-order: 4
+order: 5
 package: "hu.rsc.eartrainer"
 app_page: "/apps/solfino/hu/"
 summary: "A sok szabad időben elkezdtem gitározni"

@@ -1,7 +1,7 @@
 ---
 title: "Then & Now Camera"
 app: "Then & Now Camera"
-order: 6
+order: 7
 package: "hu.rsc.photo.before.after"
 summary: "An old dream: same spot, same angle"
 description: "I don't like racing games, but they used to have a fashionable feature (maybe they still do): ghost mode, where you raced against your own previous…"

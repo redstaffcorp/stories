@@ -1,7 +1,7 @@
 ---
 title: "SliceDash"
 app: "SliceDash"
-order: 5
+order: 6
 package: "hu.rsc.fluxlines"
 summary: "Retró játék, amit a gyerekemmel találtunk ki"
 description: "Szerencsére van közös hobbink, például a gamerkedés. Ő pár éve tolja, én kisebb-nagyobb kihagyásokkal 40 éve. A mai játékokról sokszor eszembe jut egy-egy…"

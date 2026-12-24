@@ -1,7 +1,7 @@
 ---
 title: "SliceDash"
 app: "SliceDash"
-order: 5
+order: 6
 package: "hu.rsc.fluxlines"
 summary: "A retro game my kid and I came up with"
 description: "Luckily we share some hobbies, gaming for one. My kid has been at it for a few years, me — with longer and shorter breaks — for 40. Today's games…"

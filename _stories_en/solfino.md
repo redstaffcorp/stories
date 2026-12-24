@@ -1,7 +1,7 @@
 ---
 title: "Solfino"
 app: "Solfino"
-order: 4
+order: 5
 package: "hu.rsc.eartrainer"
 app_page: "/apps/solfino/"
 summary: "With all that free time, I started playing the guitar"

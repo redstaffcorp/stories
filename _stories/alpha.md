@@ -1,7 +1,7 @@
 ---
 title: "Alpha"
 app: "Alpha"
-order: 7
+order: 8
 package: "hu.rsc.alpha"
 summary: "A kutya nálam maradt, és mindig én viszem sétálni"
 description: "Maja egy nagyon jól sikerült kis keverék: sportos, nagy mozgásigényű, kecses állat, akinek elengedhetetlen a megfelelő mennyiségű és minőségű mozgás.…"

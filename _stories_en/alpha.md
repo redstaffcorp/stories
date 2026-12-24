@@ -1,7 +1,7 @@
 ---
 title: "Alpha"
 app: "Alpha"
-order: 7
+order: 8
 package: "hu.rsc.alpha"
 summary: "The dog stayed with me, and I'm always the one who walks her"
 description: "Maja is a lovely little mixed breed: sporty, high-energy and graceful, and she absolutely needs the right amount and the right kind of exercise.…"

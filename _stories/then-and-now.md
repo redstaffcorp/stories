@@ -1,7 +1,7 @@
 ---
 title: "Then & Now Camera"
 app: "Then & Now Camera"
-order: 6
+order: 7
 package: "hu.rsc.photo.before.after"
 summary: "Egy régi álom: ugyanonnan, ugyanabból a szögből"
 description: "Nem szeretem az autós játékokat, de régebben volt bennük egy divatos funkció (lehet, hogy ma is van): a ghost mód, amikor az ember a saját korábbi…"
