@@ -24,3 +24,10 @@ Termékoldal appokként, az AI-asszisztenseknek és a webes keresésnek: mit tud
 - A Play-link `utm_source=apppage`, `utm_content=<nyelv>`, így a Play Console-ban külön látszik a történetektől.
 - Amíg egy oldal nincs jóváhagyva: `published: false` (nem fordul le, a sitemapbe sem kerül).
 - Történet → appoldal: a történet front matterében `app_page: "/apps/<app>/hu/"` (magyar) vagy `"/apps/<app>/"` (angol); a Play-gomb mellett jelenik meg. Appoldal → történet: az appoldal `story:` mezője (lábléc) és a szöveg utolsó mondata.
+
+## Látogatottságmérés
+- GA4 Measurement Protocol, süti és gtag.js nélkül (`assets/stats.js`, ország: `assets/zones.js`, a SmartWorth oldalról). Mindkét sablon a `_includes/stats.html`-en át tölti be.
+- GA4: Red Staff fiók, „Stories” tulajdon. Események: `page_view`, `play_click` (kattintás Play-linkre, `app` = csomagnév).
+- A forrás a `visit_source` mezőben: `utm_source`, ennek híján a hivatkozó oldal gépneve, `internal` vagy `direct`.
+- Az azonosító oldalbetöltésenként új, ezért a „felhasználók” száma oldalmegnyitást jelent, visszatérő látogató nem látszik.
+- A lábléc mérésről szóló mondata: `stats_note` a `_data/i18n.yml`-ben.

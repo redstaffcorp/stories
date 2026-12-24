@@ -39,6 +39,8 @@
   <footer class="site">
     <p><a href="{{ t.home | relative_url }}">{{ t.all_stories }}</a> · <a href="{{ t.intro | relative_url }}">{{ t.why }}</a></p>
     <p class="small">© {{ site.time | date: "%Y" }} {{ site.author }}</p>
+    <p class="small">{{ t.stats_note }}</p>
   </footer>
+  {% include stats.html %}
 </body>
 </html>

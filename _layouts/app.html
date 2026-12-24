@@ -94,6 +94,8 @@
   <footer class="site">
     <p>{% if page.story %}<a href="{{ page.story | relative_url }}">{{ t.story }}</a>{% endif %}{% if page.story and page.privacy %} · {% endif %}{% if page.privacy %}<a href="{{ page.privacy }}">{{ t.privacy }}</a>{% endif %}</p>
     <p class="small">© {{ site.time | date: "%Y" }} {{ site.author }}</p>
+    <p class="small">{% assign ui = site.data.i18n[lang] | default: site.data.i18n.en %}{{ ui.stats_note }}</p>
   </footer>
+  {% include stats.html %}
 </body>
 </html>
