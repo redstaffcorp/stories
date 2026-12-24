@@ -21,7 +21,7 @@ That's how this collection came about. Every app has its own story: which proble
 - [**Plainly**]({{ '/en/plainly/' | relative_url }}) – one-person finances, without daily bookkeeping
 - [**Alpha**]({{ '/en/alpha/' | relative_url }}) – the dog stayed with me, and I'm always the one who walks her
 - [**Noiseloom**](https://play.google.com/store/apps/details?id=hu.rsc.noise&referrer={{ site.data.i18n.en.play_referrer }}) (Google Play) – when calm and sleep were hard to come by
-- [**Sourdough**](https://play.google.com/store/apps/details?id=hu.rsc.sourdough&referrer={{ site.data.i18n.en.play_referrer }}) (Google Play) – so why not bake bread?
+- [**Sourdough**]({{ '/en/sourdough/' | relative_url }}) – because I didn't like it when the sourdough starter died
 - [**Solfino**]({{ '/en/solfino/' | relative_url }}) – with all that free time, I started playing the guitar
 - [**Then & Now Camera**]({{ '/en/then-and-now/' | relative_url }}) – an old dream: showing how much something has changed, from the same spot and the same angle
 - [**SliceDash**]({{ '/en/slicedash/' | relative_url }}) – a retro game, so my kid can see what we grew up on
