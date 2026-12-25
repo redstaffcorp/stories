@@ -8,12 +8,16 @@
     {% if s.package %}<span class="cat"><a href="https://play.google.com/store/apps/details?id={{ s.package }}&amp;referrer={{ t.play_referrer }}">Google Play</a></span>{% endif %}
   </li>
 {% endfor %}
+</ol>
+
+<h2>{{ t.more_apps }}</h2>
+<ul class="stories">
 {% for s in site.data.hamarosan %}
   <li>
-    {{ s.app }} <span class="small">({{ t.soon }})</span>
+    {{ s.app }}
     <span class="cat">{% if include.lang == "en" %}{{ s.summary_en }}{% else %}{{ s.summary }}{% endif %}</span>
     {% if s.package %}<span class="cat"><a href="https://play.google.com/store/apps/details?id={{ s.package }}&amp;referrer={{ t.play_referrer }}">Google Play</a></span>{% endif %}
     {% if s.url %}<span class="cat"><a href="{{ s.url }}">{{ t.website }}</a></span>{% endif %}
   </li>
 {% endfor %}
-</ol>
+</ul>

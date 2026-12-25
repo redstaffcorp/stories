@@ -30,9 +30,9 @@ a { color: var(--accent); }
 .pager { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line);
   padding-top: 1rem; margin-top: 2rem; font-family: system-ui, sans-serif; font-size: .95rem; }
 .pager .next { margin-left: auto; text-align: right; }
-ol.stories { padding-left: 1.25rem; }
-ol.stories li { margin: .6rem 0; }
-ol.stories .cat { display: block; font-family: system-ui, sans-serif; font-size: .85rem; color: var(--muted); }
+ol.stories, ul.stories { padding-left: 1.25rem; }
+ol.stories li, ul.stories li { margin: .6rem 0; }
+ol.stories .cat, ul.stories .cat { display: block; font-family: system-ui, sans-serif; font-size: .85rem; color: var(--muted); }
 footer.site { border-top: 1px solid var(--line); padding-top: 1rem; padding-bottom: 2rem; font-family: system-ui, sans-serif; font-size: .95rem; }
 
 /* Appoldalak (_layouts/app.html) */

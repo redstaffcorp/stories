@@ -1,5 +1,5 @@
 # Élő appok és weboldalak, amelyeknek a története még nincs kész.
-# A főoldal listájában „(hamarosan)” felirattal, link nélkül jelennek meg.
+# A főoldalon a történetek alatt, a „További appjaim” részben jelennek meg (cím: more_apps az i18n.yml-ben).
 # Ha egy történet elkészül: innen törölni, és _stories/<app>.md-ként felvenni.
 # Appnál package (Play-link), weboldalnál package helyett url.
 - app: "Noiseloom"
@@ -34,7 +34,3 @@
   package: "hu.rsc.zbuster"
   summary: "Játék, amelyben a blokkok megfertőzik egymást"
   summary_en: "A game where blocks infect each other"
-- app: "SmartWorth"
-  url: "https://redstaffcorp.github.io/smartworth/"
-  summary: "Weboldal, amely kérdésekkel segít átgondolni, megéri-e megvenni egy okoseszközt"
-  summary_en: "A website that asks the questions worth thinking through before you buy a smart home device"
