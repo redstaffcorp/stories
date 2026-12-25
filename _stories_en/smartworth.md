@@ -22,6 +22,8 @@ And I haven't even mentioned the apps. I have a device I often don't bother turn
 
 That's how the idea was born, out of pure outrage. These were the questions I should have asked before buying anything; I just didn't know they existed. And nobody in the shop said a word.
 
+I know that for many people the smart home is almost a religion, like Linux. As a programmer I even get it: spending a weekend on making a lamp switch itself on is actually fun. But let's try to think like the average person now and then. Never mind the answers, they don't even know these are questions they should be asking. And it isn't their job to know, just as it isn't their job to run Linux. They just want a lamp.
+
 That's why SmartWorth, for once, isn't an app but a website. You look for something like this when you're just about to buy something, and nobody should have to install anything because of a light bulb. You pick what you're considering, for example a smart light, a smart plug, a smart lock or a hub, and the site asks you about everyday use. Who will still press the old switch? Is there room for one more on your hub? Could something simpler do it? At the end you can see what else you'd need, and whether it's really worth it for you.
 
 It also has a 20-second rule: if switching by phone takes longer than walking over to the button, nobody will use the phone day to day. Sadly, I know this from experience. :)

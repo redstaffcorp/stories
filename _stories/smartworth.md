@@ -22,6 +22,8 @@ Az appokról még nem is beszéltem. Van olyan eszközöm, amelyiket gyakran be 
 
 Így született meg az ötlet, tiszta felháborodásból. Ezeket a kérdéseket nekem kellett volna feltennem, még a vásárlás előtt, csak nem tudtam, hogy léteznek. A boltban meg senki nem szólt.
 
+Tudom, hogy az okosotthon sokaknak szinte vallás, mint a Linux. Programozóként értem is: egy hétvégét rászánni, hogy a lámpa magától kapcsoljon, az tulajdonképpen szórakozás. De próbáljunk meg néha az átlagember fejével gondolkodni. Ő nemhogy a válaszokat nem ismeri, azt sem tudja, hogy ezeket a kérdéseket fel kellene tennie. Nem is dolga, ahogy az sem, hogy Linuxot üzemeltessen. Ő csak egy lámpát szeretne.
+
 A SmartWorth ezért kivételesen nem app, hanem weboldal. Ilyet az ember akkor keres, amikor épp venni akar valamit, és egy villanykörte miatt senki ne telepítsen semmit. Ki kell választani, min gondolkodsz, például okoslámpán, okoskonnektoron, okoszáron vagy hubon, és az oldal végigkérdez a hétköznapi használaton. Ki fogja még megnyomni a régi kapcsolót? Elfér még a hubodon? Tudja ezt valami egyszerűbb is? A végén látszik, mi minden kell még hozzá, és hogy tényleg megéri-e neked.
 
 Van benne egy 20 másodperces szabály is: ha telefonról kapcsolni tovább tart, mint odamenni a gombhoz, akkor a hétköznapokban senki nem fogja telefonról kapcsolni. Ezt sajnos saját tapasztalatból tudom. :)
