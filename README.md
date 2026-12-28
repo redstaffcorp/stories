@@ -4,6 +4,7 @@ Történet-oldal az appokról: https://redstaffcorp.github.io/stories/
 
 - Jekyll, a GitHub Pages fordítja (nincs build-lépés).
 - Történetek: `_stories/<app>.md`, front matterben `order`, `package`, `ready`.
+- Ha az app az itch.io-n is fent van: `itch: "<cím>"` a front matterben; a történet végén második gomb, a főoldali listában második link lesz belőle.
 - Csak `ready: true` történet kap linket a főoldalon és a lapozóban.
 - Sablon: `_layouts/`, stílus: `assets/style.css`.
 
