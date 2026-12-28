@@ -26,4 +26,6 @@ Luckily, my friend did install it. The only thing left to worry about was whethe
 
 We didn't have to. On the morning of the 24th his screenshot arrived: did you know the app had this in it? That's when we told him it was personal, handmade, just for you. In truth it appears for anyone, but since he was the only person who had the app installed at that point, it really was just for him.
 
+After Christmas I asked him whether it really helps him fall asleep. He said: "It does for me, and I think it's better for the dog too, that it isn't pitch dark all at once but changes slowly, because then the guard-dog routine doesn't start." Of course, that's just the experience of one man and one dog. But I couldn't have wished for more from a present. :)
+
 Sleep Dimmer is free, has no ads, asks for no permissions, works without an internet connection and collects no data.

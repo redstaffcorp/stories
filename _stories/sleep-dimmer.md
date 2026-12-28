@@ -26,4 +26,6 @@ A barátom szerencsére fel is telepítette. Már csak azon izgultunk, hogy kar�
 
 Nem kellett. 24-én már délelőtt jött tőle a képernyőkép: te tudtad, hogy ilyen is van az appban? Akkor elárultuk neki, hogy ez személyes, handmade, just for you. Persze igazából bárkinek megjelenik, de mivel akkor ő volt az app egyetlen telepítője, tényleg csak neki szólt.
 
+Karácsony után megkérdeztem tőle, tényleg segít-e neki elaludni. Ezt válaszolta: „Nekem igen, meg az volt, hogy szerintem a kutyának is jobb így, hogy nem egyből full sötét van, hanem lassan változik, mert ilyenkor nem kezd őrködni.” Ez persze csak egy ember és egy kutya tapasztalata. De ajándéknál ennél többet nem is kívánhattam. :)
+
 A Sleep Dimmer ingyenes, reklám sincs benne, nem kér engedélyt, internet nélkül működik, és semmilyen adatot nem gyűjt.
